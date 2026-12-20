@@ -11,4 +11,4 @@
 - https://dune-hd.com/firmware/ip_control/dune_ip_control_overview.txt
 - http://192.168.5.23/cgi-bin/do?cmd=launch_media_url&media_url=www://http://google.com
 - http://dune-hd.com/support/misc/media_url.txt
-- 
+- http://192.168.5.23/cgi-bin/do?cmd=status
