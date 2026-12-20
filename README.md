@@ -1,2 +1,14 @@
 `http://192.168.5.23/cgi-bin/do?cmd=start_file_playback&media_url=storage_name://MULTIBOOT_1e00_3a66/silang/1.mp4`
 `http://192.168.5.23/cgi-bin/plugins/remote-control/do?cmd=ls&folder_url=/MULTIBOOT_1e00_3a66`
+- https://dune-hd.com/firmware/mobile_apps/
+- https://dune-hd.com/support/ip_control/dune_ip_control_overview.txt
+- https://dune-hd.com/support/ip_control/dune_ip_control_overview.txt
+- https://dune-hd.com/firmware/
+- https://dune-hd.com/firmware/mobile_apps/
+- https://dune-hd.com/dunecontrol/
+- https://dune-hd.com/firmware/ip_control/remote_control_plugin_http_api.txt
+- https://dune-hd.com/firmware/ip_control/dune_ip_control_overview.txt
+- https://dune-hd.com/firmware/ip_control/dune_ip_control_overview.txt
+- http://192.168.5.23/cgi-bin/do?cmd=launch_media_url&media_url=www://http://google.com
+- http://dune-hd.com/support/misc/media_url.txt
+- 
