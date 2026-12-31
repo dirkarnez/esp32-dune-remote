@@ -3,6 +3,13 @@ Dune HD Smart D1 Media Player
 - http://192.168.5.23/cgi-bin/do?cmd=start_file_playback&media_url=storage_name://MULTIBOOT_1e00_3a66/silang/1.mp4
 - http://192.168.5.23/cgi-bin/plugins/remote-control/do?cmd=ls&folder_url=/MULTIBOOT_1e00_3a66
 - http://192.168.5.23/cgi-bin/do?cmd=start_playlist_playback&media_url=storage_name://MULTIBOOT_1e00_3a66/testing/213.m3u&start_index=0
+  - ```
+    #EXTM3U
+    #EXTINF:-1,1.mp4
+    ./1.mp4
+    #EXTINF:-1,2.mp4
+    ./2.mp4
+    ```
 
 - `ffmpeg -i "${file}" -vf "scale='min(1920,iw)':'min(1080,ih)':force_original_aspect_ratio=decrease,format=yuv420p" -c:v libx264 -profile:v high -level:v 4.1 -crf 20 -preset medium -c:a aac -b:a 256k -movflags +faststart  "${FILE_NAME_WITHOUT_EXTENSION}-converted.mp4"`
 - https://dune-hd.com/firmware/mobile_apps/
