@@ -13,6 +13,7 @@ Dune HD Smart D1 Media Player
       ```
 - IPTV
   - http://192.168.5.23/cgi-bin/do?cmd=start_playlist_playback&media_url=http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
+  - http://192.168.5.23/cgi-bin/do?cmd=start_playlist_playback&media_url=http://15.204.246.24:8080/NatGeoHD/index.m3u8
 - IR
   - Power: http://192.168.5.23/cgi-bin/do?cmd=ir_code&ir_code=BC43BF00
   - OK: http://192.168.5.23/cgi-bin/do?cmd=ir_code&ir_code=FB04BF00
