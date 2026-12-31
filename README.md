@@ -13,6 +13,9 @@ Dune HD Smart D1 Media Player
       ```
 - IPTV
   - http://192.168.5.23/cgi-bin/do?cmd=start_playlist_playback&media_url=http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
+- IR
+  - Power: http://192.168.5.23/cgi-bin/do?cmd=ir_code&ir_code=BC43BF00
+  - OK: http://192.168.5.23/cgi-bin/do?cmd=ir_code&ir_code=FB04BF00
 - `ffmpeg -i "${file}" -vf "scale='min(1920,iw)':'min(1080,ih)':force_original_aspect_ratio=decrease,format=yuv420p" -c:v libx264 -profile:v high -level:v 4.1 -crf 20 -preset medium -c:a aac -b:a 256k -movflags +faststart  "${FILE_NAME_WITHOUT_EXTENSION}-converted.mp4"`
 - https://dune-hd.com/firmware/mobile_apps/
 - https://dune-hd.com/support/ip_control/dune_ip_control_overview.txt
